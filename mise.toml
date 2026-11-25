@@ -1,3 +1,6 @@
 [dotfiles]
 "~/.config/fish" = { source = "fish", mode = "symlink-each", exclude = [".DS_Store"] }
 "~/.config/starship.toml" = { source = "starship.toml" }
+
+[bootstrap.hooks]
+post-dotfiles = "bash -e '{{ config_root }}/setup_stuff'"

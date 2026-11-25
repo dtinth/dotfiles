@@ -1,6 +1,6 @@
 # dtinth/dotfiles
 
-Bootstrapped using [Dotbot](https://github.com/anishathalye/dotbot).
+Bootstrapped using [mise dotfiles](https://mise.jdx.dev/dotfiles.html).
 
 For more information, check out the [project documention page](https://docs.dt.in.th/dotfiles/index.html).
 

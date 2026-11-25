@@ -24,9 +24,8 @@ USER devenv
 ENV PATH="/home/devenv/.local/bin:/home/devenv/.local/share/mise/shims:$PATH"
 
 WORKDIR /home/devenv/dotfiles
-COPY --chown=devenv:devenv ./vendor/*.tar.gz ./vendor/
 COPY --chown=devenv:devenv ./fish/ ./fish/
-COPY --chown=devenv:devenv ./install ./install.conf.yaml ./setup_stuff ./
+COPY --chown=devenv:devenv ./install ./mise.toml ./setup_stuff ./
 RUN touch ./starship.toml
 RUN ./install
 COPY --chown=devenv:devenv ./ ./

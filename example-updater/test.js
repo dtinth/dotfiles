@@ -57,7 +57,7 @@ tester.session('update_dotfiles', async (s) => {
   await s.resize(80, 40)
   await s.expect(PROMPT)
   await s.send('update_dotfiles\r')
-  await s.expect('All tasks executed successfully')
+  await s.expect('Dotfiles installed')
   await s.capture('update_dotfiles')
 })
 
