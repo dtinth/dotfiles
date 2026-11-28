@@ -8,13 +8,13 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "11.23.0",
+      "version": "12.23.0",
       "onFail": "download"
     }
   },
-  "packageManager": "pnpm@11.23.0",
+  "packageManager": "pnpm@12.23.0",
   "type": "module"
 }
 
-devenv@test:/tmp/pnpm_test package@v1.0.0 node@v26.7.0
+devenv@test:/tmp/pnpm_test package@v1.0.0 node@v26.13.1 took 2s
 ⬢ [Docker] $
