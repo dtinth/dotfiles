@@ -2,7 +2,7 @@ name: Publish
 on:
   workflow_dispatch:
   push:
-    branches: [master]
+    branches: [main]
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: dtinth/devenv

@@ -44,7 +44,7 @@ function unquote(str) {
 function getGitHubUrl(path, index, fileContents) {
   if (path.startsWith('/')) return null
   const lineNumber = getLineNumber(index, fileContents)
-  return `https://github.com/dtinth/dotfiles/blob/master/${path}#L${lineNumber}`
+  return `https://github.com/dtinth/dotfiles/blob/main/${path}#L${lineNumber}`
 }
 
 function getLineNumber(index, fileContents) {
