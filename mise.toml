@@ -1,3 +1,6 @@
+# Older versions reject package names without a "manager:" prefix
+min_version = "2026.11.14"
+
 [dotfiles]
 "~/.config/fish" = { source = "fish", mode = "symlink-each", exclude = [".DS_Store"] }
 "~/.config/starship.toml" = { source = "starship.toml" }
