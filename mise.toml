@@ -15,6 +15,18 @@ rsync = { version = "latest", os = ["linux"] }
 [bootstrap.user]
 login_shell = "fish"
 
+[bootstrap.hooks.pre-user]
+description = "Set login shell with passwordless sudo (Linux)"
+run = '''
+if [ "$(uname)" = Linux ] && command -v fish >/dev/null && sudo -n true 2>/dev/null; then
+  fish_path="$(command -v fish)"
+  if [ "$(getent passwd "$(id -un)" | cut -d: -f7)" != "$fish_path" ]; then
+    grep -qx "$fish_path" /etc/shells || echo "$fish_path" | sudo -n tee -a /etc/shells >/dev/null
+    sudo -n usermod --shell "$fish_path" "$(id -un)"
+  fi
+fi
+'''
+
 [bootstrap.hooks.final]
 description = "Configure git and install fish plugins"
 run = [
