@@ -1,6 +1,16 @@
 [dotfiles]
 "~/.config/fish" = { source = "fish", mode = "symlink-each", exclude = [".DS_Store"] }
 "~/.config/starship.toml" = { source = "starship.toml" }
+"~/.config/mise/conf.d/dotfiles.toml" = { source = "mise/conf.d/dotfiles.toml" }
+"~/.tmux.conf/dotfiles" = { line = "source-file ~/dotfiles/tmux/tmux.conf" }
 
-[bootstrap.hooks]
-post-dotfiles = "bash -e '{{ config_root }}/setup_stuff'"
+[bootstrap.packages]
+fish = "latest"
+
+[bootstrap.hooks.final]
+description = "Configure git and install fish plugins"
+run = [
+  "git config --global pull.ff only",
+  '''fish -c 'functions -q fisher; or begin; curl -sL https://git.io/fisher | source; and fisher install jorgebucaran/fisher; end' ''',
+  '''fish -c 'test -f ~/.config/fish/conf.d/git.fish; or fisher install jhillyerd/plugin-git' ''',
+]
