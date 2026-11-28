@@ -1,5 +1,5 @@
 
-devenv@test:~/dotfiles #mise-bootstrap [✘]
+devenv@test:~/dotfiles #main [✘]
 
 
 
