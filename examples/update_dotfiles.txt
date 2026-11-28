@@ -8,11 +8,13 @@ From https://github.com/dtinth/dotfiles
 Already up to date.
 mise trusted ~/dotfiles
 mise bootstrap: system packages
-mise apt: 1 package(s) already installed
+mise apt: 3 package(s) already installed
 mise bootstrap: dotfiles
 mise files: all files are applied
 mise bootstrap: dotfile edits
 mise edits: all edits are applied
+mise bootstrap: login shell
+mise login_shell: already set to /usr/bin/fish
 mise bootstrap: tools
 mise all tools are installed
 mise bootstrap: final hooks
