@@ -21,4 +21,4 @@
 ~
 [No Name]                                                     0,0-1          All
 
-[0] 0:fish*                                              "vim ~" 10:25 28-Nov-26
+[0] 0:fish*                                              "vim ~" 10:30 28-Nov-26

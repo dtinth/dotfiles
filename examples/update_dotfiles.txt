@@ -13,6 +13,8 @@ mise bootstrap: dotfiles
 mise files: all files are applied
 mise bootstrap: dotfile edits
 mise edits: all edits are applied
+mise bootstrap: pre-user hooks
+mise Set login shell with passwordless sudo (Linux)
 mise bootstrap: login shell
 mise login_shell: already set to /usr/bin/fish
 mise bootstrap: tools
