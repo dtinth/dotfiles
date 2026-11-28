@@ -1,5 +1,5 @@
 
-devenv@test:~/dotfiles #mise-bootstrap [✘]
+devenv@test:~/dotfiles #rename-master-to-main [✘]
 
 
 

@@ -4,7 +4,7 @@ Type help for instructions on how to use fish
 devenv@test:~
 ⬢ [Docker] $ update_dotfiles
 From https://github.com/dtinth/dotfiles
- * branch            master     -> FETCH_HEAD
+ * branch            main       -> FETCH_HEAD
 Already up to date.
 mise trusted ~/dotfiles
 mise bootstrap: system packages
