@@ -18,6 +18,9 @@ RUN apt-get update && export DEBIAN_FRONTEND=noninteractive \
 RUN useradd -m -s /bin/bash -G sudo devenv \
   && echo '%sudo ALL=(ALL) NOPASSWD:ALL' >> /etc/sudoers
 
+# Set the login shell up front, since chsh would prompt for a password
+RUN usermod --shell /usr/bin/fish devenv
+
 USER devenv
 
 # Add mise shims to PATH for all subsequent commands
@@ -31,6 +34,5 @@ RUN touch ./starship.toml
 RUN ./install
 COPY --chown=devenv:devenv ./ ./
 RUN ./install
-RUN sudo usermod --shell /usr/bin/fish devenv
 WORKDIR /home/devenv
 CMD fish
