@@ -3,9 +3,9 @@ Type help for instructions on how to use fish
 
 devenv@test:~
 ⬢ [Docker] $ ls dotfiles
-AGENTS.md   docker-compose.yml  examples/  install.ps1  setup_stuff
-LICENSE.md  docs/               fish/      mise.toml    starship.toml
-README.md   example-updater/    install*   raycast/     tmux/
+AGENTS.md   docker-compose.yml  examples/  install.ps1  raycast/
+LICENSE.md  docs/               fish/      mise/        starship.toml
+README.md   example-updater/    install*   mise.toml    tmux/
 
 devenv@test:~
 ⬢ [Docker] $ cd
