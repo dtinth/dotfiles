@@ -8,4 +8,4 @@ if (-not (Get-Command mise -ErrorAction SilentlyContinue)) {
 }
 
 mise trust (Join-Path $BASEDIR -ChildPath "mise.toml")
-mise dotfiles apply --yes $Args
+mise bootstrap --yes $Args

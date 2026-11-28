@@ -1,0 +1,7 @@
+# Deployed to ~/.config/mise/conf.d/ by the repo's mise.toml,
+# so these tools are installed globally.
+[tools]
+starship = "latest"
+fzf = "latest"
+gh = "latest"
+bat = "latest"
