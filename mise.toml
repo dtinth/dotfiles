@@ -6,6 +6,11 @@
 
 [bootstrap.packages]
 fish = "latest"
+mosh = { version = "latest", os = ["linux"] }
+rsync = { version = "latest", os = ["linux"] }
+
+[bootstrap.user]
+login_shell = "fish"
 
 [bootstrap.hooks.final]
 description = "Configure git and install fish plugins"
