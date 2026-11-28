@@ -1,5 +1,5 @@
 
-devenv@test:~/dotfiles #mise-dotfiles [✘]
+devenv@test:~/dotfiles #master [✘]
 
 
 
