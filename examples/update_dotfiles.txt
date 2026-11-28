@@ -7,9 +7,16 @@ From https://github.com/dtinth/dotfiles
  * branch            master     -> FETCH_HEAD
 Already up to date.
 mise trusted ~/dotfiles
+mise bootstrap: system packages
+mise apt: 1 package(s) already installed
+mise bootstrap: dotfiles
 mise files: all files are applied
-mise bootstrap: post-dotfiles hooks
-mise $ bash -e '/home/devenv/dotfiles/setup_stuff'
+mise bootstrap: dotfile edits
+mise edits: all edits are applied
+mise bootstrap: tools
+mise all tools are installed
+mise bootstrap: final hooks
+mise Configure git and install fish plugins
 ==> Dotfiles installed
 
 devenv@test:~
