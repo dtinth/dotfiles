@@ -22,7 +22,8 @@ This is a personal dotfiles repository containing configuration files for variou
 - **Run development environment**: `docker run -v /var/run/docker.sock:/var/run/docker.sock -v /usr/bin/docker:/usr/bin/docker -h test --init -ti --rm devenv fish`
 
 ### Documentation
-- **Update abbreviations documentation**: `node docs/scripts/update-abbr.js`
+- **Update abbreviations documentation**: `node docs/scripts/update-abbr.js` (regenerates `docs/abbr.md`)
+- **Preview docs**: `thdocs dev` (live reload) or `thdocs build` — see `thdocs style-guide` for authoring conventions
 
 ## Code Style Guidelines
 
@@ -44,7 +45,7 @@ This is a personal dotfiles repository containing configuration files for variou
 ### File Organization
 - **Fish configs**: Place in `fish/conf.d/` for configuration, `fish/functions/` for functions
 - **Node.js scripts**: Place in appropriate subdirectories with descriptive names
-- **Documentation**: Use Antora format in `docs/` directory
+- **Documentation**: [thdocs](https://github.com/dtinth/thdocs) (Sphinx + MyST Markdown) in `docs/`; site settings in `thdocs.toml`. Published to https://docs.dt.in.th/dotfiles/ by `.github/workflows/thdocs.yml`
 
 ## Import Patterns
 
@@ -139,7 +140,7 @@ tester.session('basic', async (s) => {
 ### Documentation Generation
 - Scripts automatically generate documentation from configuration files
 - Use glob patterns for file discovery
-- Output in Antora AsciiDoc format
+- Output in MyST Markdown
 
 ## Tooling
 
